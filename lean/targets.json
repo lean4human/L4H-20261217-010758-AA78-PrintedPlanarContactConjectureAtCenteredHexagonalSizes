@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010758-AA78-PrintedPlanarContactConjectureAtCenteredHexagonalSizes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1ef23281352bf6b46950f756099a94dae110ac15cb547ce5df70ab42fa5d5976",
+      "source": {
+        "revision": "c93dd06fa5d601573b9caaae1c3ab012337f16bd",
+        "path": "README.md",
+        "sha256": "7d6274f612494e7097077da1d23d12795ba5a22277db3679c3f23c12ab6772d2",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section 2, printed p. 102, the paragraph beginning “Assume now that”, the conjecture introduced by “Perhaps” in equation (2), and the next sentence giving the triangular-lattice lower bound.",
+        "prior_credit": "Erdős printed this conjecture and gave a triangular-lattice lower bound in the next sentence. Harborth’s 1974 theorem gives the exact contact number. At seven points it gives twelve contacts, which refutes the printed equality predicting fifteen."
+      },
+      "reading": {
+        "en": {
+          "statement": "Erdős’s equation (2) proposes a value for the planar contact number at centered hexagonal sizes. Does the following equality hold for every positive integer $r$?\n\n$$\nf_2(3r^2+3r+1)=9r^2+6r.\n$$",
+          "title": "Erdős’s printed planar contact-number conjecture at centered hexagonal sizes",
+          "value": "Formalizing the printed conjecture fixes both the upper bound and its attainment, so the seven-point calculation from Harborth’s theorem gives a precise refutation."
+        },
+        "zh": {
+          "statement": "Erdős 在式（2）中提出了中心六边形数处的平面接触数。下列等式对每个正整数 $r$ 都成立吗？\n\n$$\nf_2(3r^2+3r+1)=9r^2+6r.\n$$",
+          "title": "Erdős 原刊中关于中心六边形数处的平面接触数猜想",
+          "value": "形式化原刊猜想可以同时固定最大值的上界和可达性，并用 Harborth 定理在七点情形给出确切反例。"
+        }
+      }
+    }
+  }
 }
